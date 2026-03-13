@@ -4,7 +4,7 @@ Este projeto é uma aplicação de gerenciamento de notas escolares desenvolvida
 
 ## 🚀 Tecnologias Utilizadas
 
-* **React** (Vite)
+* **React**
 * **React Router Dom** (Navegação SPA)
 * **CSS3** (Flexbox e Grid para layout responsivo)
 * **JavaScript (ES6+)**
