@@ -6,7 +6,7 @@ Este projeto é uma aplicação de gerenciamento de notas escolares desenvolvida
 
 * **React**
 * **React Router Dom** (Navegação SPA)
-* **CSS3** (Flexbox e Grid para layout responsivo)
+* **CSS3** (Flexbox e Design Responsivo)
 * **JavaScript (ES6+)**
 
 ## 📋 Requisitos Atendidos
