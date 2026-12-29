@@ -14,7 +14,7 @@ Este projeto é uma aplicação de gerenciamento de notas escolares desenvolvida
 Neste exercício, foram implementados os seguintes requisitos técnicos:
 - [x] **Menu Fixo:** Navegação persistente no topo da aplicação.
 - [x] **Configuração de Rotas:** Definição de rotas de navegação entre as páginas da aplicação (Home e Sistema de Notas).
-- [x] **Navegação SPA:** Uso do componente `Link` para transições instantâneas.
+- [x] **Navegação SPA:** Uso do componente `NavLink` para transições instantâneas.
 - [x] **CRUD Completo:** Cadastro, listagem, edição e exclusão de notas de alunos.
 
 ## 📁 Estrutura do Projeto
